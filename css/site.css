@@ -203,6 +203,13 @@ section { margin: 4rem 0 0; scroll-margin-top: 1.5rem; }
 .project h4 a { border-bottom: 0; }
 .project h4 a:hover { border-bottom: 1px solid var(--accent-2); }
 
+/* a full-width figure shown whole, above a project's gallery */
+.overview { margin: 0 0 1.5rem; }
+.overview img { width: 100%; border: 1px solid var(--rule); background: var(--bg-2); }
+.overview a { border-bottom: 0; display: block; }
+.overview figcaption { color: var(--dim); margin-top: .5rem; }
+.overview figcaption a { display: inline; border-bottom: 1px solid color-mix(in srgb, var(--accent-2) 35%, transparent); }
+
 .gallery {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
