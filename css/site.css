@@ -147,12 +147,11 @@ main { padding: 2.5rem 0 4.5rem; }
 .masthead h1 { margin-bottom: .5rem; }
 .masthead .lede {
   font-size: 1.22rem; line-height: 1.45;
-  max-width: 54ch; color: var(--fg);
-  margin: 0; text-wrap: balance;
+  color: var(--fg);
+  margin: 0;
 }
 
 .thesis {
-  max-width: var(--measure);
   font-size: 1.08rem; line-height: 1.6;
   color: var(--fg);
   border-left: 2px solid var(--accent);
@@ -166,7 +165,6 @@ main { padding: 2.5rem 0 4.5rem; }
   border-bottom: 1px solid var(--rule);
   padding: 1.3rem 0;
   color: var(--fg-2);
-  max-width: var(--measure);
 }
 .affiliation p { margin: 0; }
 
@@ -196,7 +194,7 @@ section { margin: 4rem 0 0; scroll-margin-top: 1.5rem; }
   color: var(--fg);
 }
 .area > h3::before { content: "▚ "; color: var(--accent); }
-.area > p { color: var(--fg-2); max-width: var(--measure); }
+.area > p { color: var(--fg-2); }
 
 .project { margin: 2rem 0 0; padding-left: 1.2rem; border-left: 1px solid var(--rule); }
 .project h4 { margin: 0 0 .9rem; color: var(--fg); }
@@ -233,7 +231,7 @@ section { margin: 4rem 0 0; scroll-margin-top: 1.5rem; }
 }
 .course h3 { margin: 0 0 .4rem; font-size: 1.05rem; color: var(--fg); }
 .course .meta { margin: 0 0 .9rem; }
-.course p { color: var(--fg-2); max-width: var(--measure); }
+.course p { color: var(--fg-2); }
 .course p:last-child { margin-bottom: 0; }
 
 /* ---------- people ---------- */
@@ -290,7 +288,7 @@ section { margin: 4rem 0 0; scroll-margin-top: 1.5rem; }
   border: 1px solid var(--rule);
 }
 .asset h3 { margin: 0 0 .4rem; font-size: 1rem; color: var(--fg); }
-.asset p { color: var(--fg-2); max-width: var(--measure); margin: 0 0 .6rem; }
+.asset p { color: var(--fg-2); margin: 0 0 .6rem; }
 .asset .meta { margin: 0; }
 
 /* ---------- publications ---------- */
