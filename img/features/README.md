@@ -1,0 +1,23 @@
+# Field-to-twin image credits
+
+These are complete, byte-for-byte copies of the five public JPEGs, retrieved 9 December 2026. The original framing, instrument panels, captions, legends and visible credits are intact.
+
+## Bishop Fault Scarp, California
+
+- `bishop-survey.jpg` — **1216 × 684 px; 162,347 bytes.** DREAMS Laboratory / DeepGIS. The lab's 2019 drone orthophoto is draped over the Bishop scarp in the Cesium globe; the Kestrel marker and WebXR panel are visible. This is the desktop view, not a headset capture. [Original JPEG](https://raw.githubusercontent.com/DREAMS-lab/deepgis/35890adec967bb974bca296b87620d7feb264b24/docs/images/vr-pipeline/search-page-hud.jpg) · [DeepGIS figure notes](https://github.com/DREAMS-lab/deepgis/blob/35890adec967bb974bca296b87620d7feb264b24/docs/vr-pipeline-analysis.md).
+- `bishop-rover.jpg` — **1344 × 720 px; 171,096 bytes.** Jnaneshwar Das / DREAMS Laboratory, Arizona State University. The rover HUD from the Bishop twin on 5 December 2026, not a field photograph. The forward-camera overlay, support triangle and local map are the rover's own display. [Original JPEG](https://raw.githubusercontent.com/DREAMS-lab/deepgis/35890adec967bb974bca296b87620d7feb264b24/manuscripts/dreams-substrate-techreport/figures/hud-locutus-rover.jpg) · [DREAMS substrate technical report](https://github.com/DREAMS-lab/deepgis/blob/35890adec967bb974bca296b87620d7feb264b24/manuscripts/dreams-substrate-techreport/dreams_substrate_techreport.pdf).
+
+## SES 598 lunar simulations
+
+- `moonfall-docking.jpg` — **1200 × 368 px; 33,407 bytes.** DREAMS Laboratory, [SES 598: Space Robotics and AI](https://www.deepgis.org/dreamslab/ses598/). Gazebo exterior and PX4 camera-guidance display at the end of one simulated docking run. [Original course poster](https://www.deepgis.org/static/dreams/images/ses598/ses598_moonfall_poster.jpg).
+- `moonbase-hopper.jpg` — **1280 × 740 px; 206,559 bytes.** DREAMS Laboratory, SES 598. The rover and hopper survey the simulated south-pole base; the right pane shows both camera views and the mission HUD. [Original course poster](https://www.deepgis.org/static/dreams/images/ses598/ses598_moonbase_poster.jpg) · [twin and terrain credits](https://github.com/DREAMS-lab/digital-twins/blob/8196e8f04db443d0c04f61978c8a87b75587f3ad/lunar_south_pole/README.md). Terrain derives from NASA Lunar Reconnaissance Orbiter / LOLA Site01 elevation data (PGDA product 78), with synthetic surface detail. The [“lunar base” model by popo57](https://sketchfab.com/3d-models/lunar-base-a488c1c17eb149f5bae3121f16e24358) is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the twin reorients it and removes its ground slab.
+
+The [Moonfall animation on the course page](https://www.deepgis.org/static/dreams/images/ses598/ses598_moonfall_banner.gif) is a GIF. The same accelerated docking reel is published as a [canonical MP4](https://github.com/DREAMS-lab/digital-twins/blob/8196e8f04db443d0c04f61978c8a87b75587f3ad/moonfall/media/moonfall_reel.mp4); the [direct video source](https://raw.githubusercontent.com/DREAMS-lab/digital-twins/8196e8f04db443d0c04f61978c8a87b75587f3ad/moonfall/media/moonfall_reel.mp4) was verified in a browser. It is silent H.264, 1920 × 588 px, 34.9 s, 2,350,082 bytes. The course also links a [separate 174 s real-time recording](https://github.com/DREAMS-lab/digital-twins/blob/8196e8f04db443d0c04f61978c8a87b75587f3ad/moonfall/media/moonfall_realtime.mp4).
+
+## Tempe, Arizona
+
+`tempe-world-model.jpg` — **1800 × 1165 px; 386,196 bytes.** A fixed copy of the DREAMS Laboratory / DeepGIS map **drawn 3 December 2026 at 17:51 UTC** (state `74de94998302516b`). [Original JPEG](https://deepgis.org/world-model/zones/az/tempe.jpg) · [live map, legend and accessible text](https://deepgis.org/world-model/zones/az/tempe). Those URLs publish the latest edition and can change.
+
+- **Detection imagery:** Microsoft Bing Aerial, one imagery vintage dated **1 March–1 September 2023**. The map fused 19,097 objects from 139 captures of that same imagery, not 139 independent dates. Colours show DeepGIS category estimates as last seen, not present-day land cover.
+- **Visible background photograph:** U.S. Department of Agriculture, National Agriculture Imagery Program (USDA NAIP), **15 and 17 September 2023**. This is the photograph *beneath* the coloured overlay, not the imagery on which objects were detected.
+- **Municipal boundary:** U.S. Census Bureau TIGERweb, incorporated place **0473000** (Tempe city, Arizona). Object inference and cartography: DeepGIS scene store, using SAM 3 and other models on basemap captures.
