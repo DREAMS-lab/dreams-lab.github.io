@@ -57,6 +57,14 @@ body {
 
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
+.skip-link {
+  position: absolute; z-index: 1; top: .5rem; left: .5rem;
+  padding: .5rem 1rem; background: var(--bg);
+  transform: translateY(calc(-100% - 1rem));
+}
+.skip-link:focus { transform: none; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
 a {
   color: var(--accent-2);
   text-decoration: none;
@@ -167,6 +175,7 @@ main { padding: 2.5rem 0 4.5rem; }
   color: var(--fg-2);
 }
 .affiliation p { margin: 0; }
+.affiliation .entry-points { margin-top: .65rem; }
 
 /* ---------- sections ---------- */
 
@@ -184,6 +193,8 @@ section { margin: 4rem 0 0; scroll-margin-top: 1.5rem; }
   color: var(--accent-2);
 }
 .section-head .meta { margin: 0; }
+.focus-links { display: flex; flex-wrap: wrap; gap: .35rem 1rem; }
+:is(h3, h4)[id] { scroll-margin-top: 1.5rem; }
 
 /* ---------- focus areas ---------- */
 
@@ -221,6 +232,23 @@ section { margin: 4rem 0 0; scroll-margin-top: 1.5rem; }
 }
 .gallery a { border-bottom: 0; display: block; }
 .gallery figcaption { color: var(--dim); margin-top: .5rem; }
+
+/* Field evidence and instrument displays need their entire frame, even on a phone. */
+.field-pair {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem; margin-bottom: 1rem;
+}
+.evidence { margin: 0; min-width: 0; }
+.evidence > a { display: block; border: 0; }
+.evidence img, .evidence video {
+  width: 100%; height: auto; aspect-ratio: auto; object-fit: contain;
+  border: 1px solid var(--rule); background: var(--bg-2);
+}
+.evidence figcaption { margin-top: .6rem; color: var(--fg-2); }
+.evidence figcaption strong { color: var(--fg); }
+.gallery .evidence figcaption a { display: inline; border-bottom: 1px solid currentColor; }
+.course .evidence { margin: 1rem 0 1.25rem; }
+.mission-replay { max-width: 52rem; }
 
 /* ---------- course ---------- */
 
@@ -332,6 +360,7 @@ section { margin: 4rem 0 0; scroll-margin-top: 1.5rem; }
   .masthead { grid-template-columns: 1fr; gap: 1.5rem; text-align: left; }
   .masthead img { width: 128px; }
   .masthead .lede { font-size: 1.08rem; }
+  .field-pair { grid-template-columns: 1fr; }
   .asset { grid-template-columns: 1fr; gap: 1rem; }
   .asset img { max-width: 320px; }
   .alumni { columns: 1; }

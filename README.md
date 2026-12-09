@@ -22,8 +22,12 @@ people, projects, assets, and publications live in a database. That portal is
 the place to edit records; this site is a static copy that stays up when the
 server does not. When the two drift apart, the portal is authoritative.
 
-Images were downloaded from the portal rather than hot-linked, and resized to
-1400px on the long edge. The originals it pointed at ran as large as 36 MB.
+Most archive photographs were downloaded from the portal rather than hot-linked,
+and resized to 1400px on the long edge. The originals it pointed at ran as large
+as 36 MB. The [field-to-twin image credits](img/features/README.md) identify
+the public sources and editions of the five featured survey, map and simulation
+images. These stills are served locally. The two mission players load external
+recordings on demand, so the posters and captions also work without the video hosts.
 
 ## Preview
 

@@ -10,6 +10,7 @@
 <link rel="icon" href="/img/logo.png">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <div class="wrap">
   <nav class="nav" aria-label="Primary">
@@ -28,7 +29,7 @@
   </nav>
 </div>
 
-<main class="wrap">
+<main class="wrap" id="main" tabindex="-1">
 
   <header class="masthead">
     <img src="/img/logo.png" alt="DREAMS Laboratory logo" width="732" height="717" fetchpriority="high" decoding="async">
@@ -43,7 +44,27 @@
 
   <div class="affiliation">
     <p>The lab is affiliated with the <a href="https://sese.asu.edu">School of Earth and Space Exploration</a>, the <a href="https://globalfutures.asu.edu/">Global Futures Laboratory</a>, and the <a href="https://gdcs.asu.edu">Center for Global Discovery and Conservation Science</a>, and is located in ASU's <a href="https://cfo.asu.edu/ISTB7">Walton Center for Planetary Health</a>. Everyone interested in this research is welcome.</p>
+    <p class="entry-points">For students: <a href="#teaching">explore SES 598</a> or <a href="https://www.deepgis.org/dreamslab/ses598/quiz/">try the readiness quiz</a>. For collaborators: <a href="https://search.asu.edu/profile/3327973">contact lab director Jnaneshwar Das</a>.</p>
   </div>
+
+  <section id="field-to-twin" aria-labelledby="bishop-title">
+    <div class="section-head">
+      <h2 id="bishop-title">From field to twin</h2>
+      <p class="meta">Bishop Fault Scarp · California</p>
+    </div>
+    <p>A drone looks down on the scarp. A rover has to decide whether it can drive across the slope. At Bishop, the lab uses field surveys and a simulated rover to study the terrain from both perspectives.</p>
+    <div class="field-pair">
+      <figure class="evidence">
+        <a href="/img/features/bishop-survey.jpg"><img decoding="async" loading="lazy" src="/img/features/bishop-survey.jpg" alt="Bishop aerial survey draped over the DeepGIS globe, with the simulated Kestrel marked on the map." width="1216" height="684"></a>
+        <figcaption><strong>What we surveyed.</strong> The 2019 drone imagery is a field observation. The aircraft marker on this DeepGIS map shows the digital twin.</figcaption>
+      </figure>
+      <figure class="evidence">
+        <a href="/img/features/bishop-rover.jpg"><img decoding="async" loading="lazy" src="/img/features/bishop-rover.jpg" alt="Simulated rover camera, with a triangular wheel-support diagram showing its margin against tipping." width="1344" height="720"></a>
+        <figcaption><strong>What the rover sees in simulation.</strong> On another stretch of the scarp, the rover’s instruments show how close it is to tipping. This is a simulator view, not a field photograph.</figcaption>
+      </figure>
+    </div>
+    <p class="meta"><a href="#openuav">Explore the Bishop twin</a> · <a href="https://github.com/DREAMS-lab/deepgis/blob/master/manuscripts/dreams-substrate-techreport/dreams_substrate_techreport.pdf">Read the field-to-twin experiments (PDF)</a></p>
+  </section>
 
   <!-- ============ approach ============ -->
   <section id="approach">
@@ -73,8 +94,14 @@
     <div class="course">
       <h3>SES 598: Space Robotics and AI</h3>
       <p class="meta">Spring 2027 · Tu/Th 10:30–11:45am · room TBD, ASU Tempe campus</p>
-      <p>A comprehensive introduction to robotic exploration and AI-driven mapping and sampling, tailored for space exploration and earth observation. Students work through computer vision, simultaneous localisation and mapping, multi-robot coordination, and operation in extreme environments, moving from theory to real-world implementation with the ground, aerial, and aquatic robots held by the lab both as digital twins and as physical hardware. Students build and close the full loop — perceive, model, decide, act — first on the twin, then in the field. The course closes with a group project in which students design and demonstrate an end-to-end robotic system.</p>
-      <p class="meta"><a href="https://www.deepgis.org/dreamslab/ses598/">Course page →</a> · <a href="https://github.com/DREAMS-lab/ses598-space-robotics-and-ai-2026">2026 course materials on GitHub</a></p>
+      <p>How does a spacecraft dock when its target is spinning? Students work with perception, mapping, and control on robotic missions, then test a change against a baseline and defend the result in a team project.</p>
+      <figure class="evidence">
+        <video controls playsinline preload="none" width="1200" height="368" poster="/img/features/moonfall-docking.jpg" aria-label="Moonfall simulation: accelerated, silent docking replay" aria-describedby="moonfall-caption">
+          <source src="https://raw.githubusercontent.com/DREAMS-lab/digital-twins/8196e8f04db443d0c04f61978c8a87b75587f3ad/moonfall/media/moonfall_reel.mp4" type="video/mp4">
+        </video>
+        <figcaption id="moonfall-caption"><strong>Moonfall · simulation.</strong> A PX4-controlled chaser matches the target’s spin and docks. The exterior and guidance views show the same approach. <a href="https://github.com/DREAMS-lab/digital-twins/blob/8196e8f04db443d0c04f61978c8a87b75587f3ad/moonfall/media/moonfall_reel.mp4">Watch the docking replay</a> (35 s, accelerated, silent).</figcaption>
+      </figure>
+      <p class="meta"><a href="https://www.deepgis.org/dreamslab/ses598/">Spring 2027 course page</a> · <a href="https://www.deepgis.org/dreamslab/ses598/quiz/">Pre-enrollment readiness quiz</a> · <a href="https://github.com/DREAMS-lab/ses598-space-robotics-and-ai-2026">2026 course materials on GitHub</a></p>
     </div>
   </section>
 
@@ -82,11 +109,13 @@
   <section id="research">
     <div class="section-head">
       <h2>Focus areas</h2>
-      <p class="meta">terrestrial · aquatic · cyber-physical · planetary · theory · craft</p>
+      <nav class="focus-links meta" aria-label="Focus areas">
+        <a href="#terrestrial">Terrestrial</a><a href="#aquatic">Aquatic</a><a href="#cyber-physical">Cyber-physical twins</a><a href="#planetary">Planetary</a><a href="#theory">Theory</a><a href="#craft">Craft</a>
+      </nav>
     </div>
 
     <div class="area">
-      <h3>Terrestrial</h3>
+      <h3 id="terrestrial">Terrestrial</h3>
       <p>Projects span geomorphology, drylands ecology, and precision agriculture. Systems and algorithms operate as a network of autonomous ground and aerial vehicles, and ground-based static sensors, enabled by cyber-physical twins.</p>
 
       <div class="project">
@@ -112,16 +141,21 @@
       </div>
 
       <div class="project">
-        <h4><a href="https://github.com/darknight-007/earth-rover">EarthRover: Affordable and Sustainable Mobility Autonomy for 4D Environmental Monitoring</a></h4>
+        <h4 id="earthrover-evidence"><a href="https://github.com/darknight-007/earth-rover">EarthRover: Affordable and Sustainable Mobility Autonomy for 4D Environmental Monitoring</a></h4>
+        <p>What can the rover check that the aerial map can’t? A patch that looks like lawn from above may be behind a fence at sensor height. The field experiment records the camera view and laser target so a spectrum isn’t assigned to the wrong surface.</p>
         <div class="gallery">
           <figure><img loading="lazy" decoding="async" src="/img/earthrover-field.jpg" alt="EarthRover solar tricycle platform driving on a path." width="600" height="338"></figure>
           <figure><img loading="lazy" decoding="async" src="/img/earthrover.jpg" alt="EarthRover with rear solar panel assembly and avionics mast." width="544" height="968"></figure>
+          <figure class="evidence">
+            <a href="/img/features/tempe-world-model.jpg"><img loading="lazy" decoding="async" src="/img/features/tempe-world-model.jpg" alt="DeepGIS map of Tempe with classified areas, gaps in coverage, and a legend." width="1800" height="1165"></a>
+            <figcaption><strong>Overhead map, not a rover survey.</strong> This 3 Dec 2026 edition combines 139 captures of one 2023 Bing imagery vintage. Background: USDA NAIP; boundary: US Census TIGERweb. <a href="https://deepgis.org/world-model/zones/az/tempe">Latest map and text legend</a> · <a href="https://github.com/DREAMS-lab/deepgis/blob/master/manuscripts/tempe-experiments-techreport/tempe_experiments_techreport.pdf">Tempe field experiments (PDF)</a>.</figcaption>
+          </figure>
         </div>
       </div>
     </div>
 
     <div class="area">
-      <h3>Aquatic</h3>
+      <h3 id="aquatic">Aquatic</h3>
       <p>Robotic boats and autonomous underwater vehicles for limnological, littoral, and coastal mapping and sampling of the water column and the benthos.</p>
 
       <div class="project">
@@ -157,7 +191,7 @@
     </div>
 
     <div class="area">
-      <h3>Cyber-Physical Twins</h3>
+      <h3 id="cyber-physical">Cyber-Physical Twins</h3>
       <p>Digital and physical twins leveraging cyber-physical systems, for simulation studies, dynamical analysis, and predictive modelling of environmental processes.</p>
 
       <div class="project">
@@ -168,6 +202,7 @@
           <a href="/img/deepgis-quad-chart.pdf"><img loading="lazy" decoding="async" src="/img/deepgis-quad-chart.jpg" alt="DeepGIS-XR quad chart. One: a 3D globe in the browser, flown like a drone and draped with open data layers such as surface temperature, lidar relief, faults, geology and drone rock surveys. Two: an AI pilot that answers in plain language, live robots on the globe, and a VR cockpit. Three: the EarthRover field loop, combining spectrometer, laser ranger, stereo cameras and pose into vegetation, material and light measurements sent over Starlink. Four: how the system is hosted, what is live, and what comes next." width="1920" height="1080"></a>
           <figcaption>Quad chart of 9 November 2026: the globe and its data layers, the AI pilot and VR cockpit, the EarthRover field loop, and how it runs. It predates the world model; <a href="https://deepgis.org/#at-a-glance">deepgis.org</a> has the current notes · <a href="/img/deepgis-quad-chart.pdf">PDF</a></figcaption>
         </figure>
+        <p class="meta"><a href="https://github.com/DREAMS-lab/deepgis/blob/master/docs/vr-pipeline-analysis.md">Inside the XR cockpit</a>: browser-test views, how the panels work, and what still needs testing on a headset.</p>
         <div class="gallery">
           <figure><img loading="lazy" decoding="async" src="/img/deepgis-annotation.gif" alt="Animated demonstration of the DeepGIS annotation interface." width="300" height="150"></figure>
           <figure><img loading="lazy" decoding="async" src="/img/deepgis-crater.png" alt="Crater segmentation produced in DeepGIS." width="320" height="191"></figure>
@@ -190,7 +225,8 @@
       </div>
 
       <div class="project">
-        <h4><a href="https://github.com/Open-UAV/openuav-turbovnc">OpenUAV Simulation Testbed</a></h4>
+        <h4 id="openuav">OpenUAV Simulation Testbed</h4>
+        <p>In the <a href="https://github.com/DREAMS-lab/digital-twins/tree/main/kestrel">Bishop world</a>, Kestrel surveys from the air while Badger explores on the ground. The <a href="https://github.com/DREAMS-lab/digital-twins">current digital twins repository</a> collects the worlds and vehicle models; the <a href="https://github.com/Open-UAV/openuav-turbovnc">original OpenUAV testbed</a> documents the browser-based simulation environment.</p>
         <div class="gallery">
           <figure><img loading="lazy" decoding="async" src="/img/openuav-sim.jpg" alt="OpenUAV simulated drone flying in a Gazebo world." width="600" height="338"></figure>
           <figure>
@@ -203,7 +239,7 @@
     </div>
 
     <div class="area">
-      <h3>Planetary</h3>
+      <h3 id="planetary">Planetary</h3>
       <p>Surface feature mapping, vision systems, and digital twins, with a focus on Mars and the Moon.</p>
 
       <div class="project">
@@ -222,6 +258,16 @@
       </div>
 
       <div class="project">
+        <h4>Lunar south pole: a rover and hopper survey the base</h4>
+        <figure class="evidence mission-replay">
+          <video controls playsinline preload="none" width="1280" height="740" poster="/img/features/moonbase-hopper.jpg" aria-label="Lunar south-pole rover and hopper simulation" aria-describedby="moonbase-caption">
+            <source src="https://www.deepgis.org/static/dreams/images/ses598/ses598_moonbase.mp4" type="video/mp4">
+          </video>
+          <figcaption id="moonbase-caption">The hopper leaves the rover, surveys the base, and returns. Gazebo and the onboard camera display run side by side. This replay is accelerated 3–12× and uses position supplied by the simulator, not vision navigation. <a href="https://www.deepgis.org/static/dreams/images/ses598/ses598_moonbase.mp4">Watch the mission</a> (37 s) · <a href="https://github.com/DREAMS-lab/digital-twins/tree/main/lunar_south_pole">Twin and terrain sources</a>. Lunar base adapted from <a href="https://sketchfab.com/3d-models/lunar-base-a488c1c17eb149f5bae3121f16e24358">popo57’s model</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</figcaption>
+        </figure>
+      </div>
+
+      <div class="project">
         <h4><a href="https://github.com/darknight-007/dreams-pod-high-altitude/">High-altitude balloon payload with attitude control and predictive scheduling</a></h4>
         <div class="gallery">
           <figure><img loading="lazy" decoding="async" src="/img/balloon-payload-bench.jpg" alt="High-altitude balloon payload on the bench during integration." width="529" height="642"></figure>
@@ -231,13 +277,13 @@
     </div>
 
     <div class="area">
-      <h3>Theory</h3>
+      <h3 id="theory">Theory</h3>
       <p>Distinction dynamics is the question beneath the hardware made precise: what an agent can tell apart is not fixed, and every observation changes it. Spectral kernel dynamics treats that capacity — the kernel — as a dynamical variable governed by Maximum Caliber, yielding the most probable paths a perceiving system takes through what it can represent and a lower bound on what that change costs.</p>
       <p class="meta"><a href="https://arxiv.org/abs/2604.09745">Spectral kernel dynamics via Maximum Caliber</a> · <a href="https://arxiv.org/abs/2604.20887">applied to planetary surface graphs</a></p>
     </div>
 
     <div class="area">
-      <h3>Craft and public art</h3>
+      <h3 id="craft">Craft and public art</h3>
       <p>The twin pipeline also runs the other way. In <a href="https://arxiv.org/abs/2603.27801">Engineering Mythology</a>, DeepGIS served as a 1:1 template engine for master artisans in Odisha, India, building <a href="https://darknight-007.github.io/fire/navagunjara/"><em>Navagunjara Reborn</em></a>, an 18-foot sculpture for Burning Man, produced through <a href="https://earthinnovationhub.org">Earth Innovation Hub</a>. The artisans work as knowledge-peers rather than fabricators, with craft mastery and engineering treated as interacting knowledge systems. The sculpture's 2026 reincarnation tests the same claim a digital twin makes: that identity can persist through documented re-instantiation.</p>
     </div>
   </section>
@@ -419,7 +465,7 @@
         <div>
           <h3>EarthRover</h3>
           <p>A 26-inch Schwinn adult tricycle frame augmented with a front electric motor, steering system, rear aerodynamic solar panel assembly, and a mast for avionics, sensing, and compute. Large wheels and low weight (65 kg) give stability and up to 50 km a day on solar, with GPS-enabled vision-based autonomous navigation on paved or unpaved paths. It can repeat paths learned from a human rider or follow specified or optimised mission plans.</p>
-          <p class="meta">EarthRover: Affordable and Sustainable Mobility Autonomy for 4D Environmental Monitoring</p>
+          <p class="meta"><a href="#earthrover-evidence">See how rover readings are checked against the Tempe map</a></p>
         </div>
       </li>
       <li class="asset">
